@@ -3,7 +3,7 @@
     $ mkdir /tmp/SPSSStatistics
     $ cp -r /Volumes/SPSSStatistics/* /tmp/SPSSStatistics/
 ```
-* Edit `installer.properties`. If using a site-wide Authorisation code (available in Mac VT KeePass), unhash `site=1`. If using the license server, unhash `license=1` and set `LSHOST`:
+* Edit `installer.properties`. If using a site-wide Authorisation code, unhash `site=1`. If using the license server, unhash `license=1` and set `LSHOST`:
 ```
     LSHOST=my.spss.licenseserver.example.com
 ```

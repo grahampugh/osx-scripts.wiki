@@ -1,0 +1,1 @@
+Welcome to the osx-scripts wiki! I'll add things that don't require files here.

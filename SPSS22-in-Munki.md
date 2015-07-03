@@ -25,7 +25,7 @@
     $ cp ~/SPSS_22.dmg /Volumes/munki_repo/pkgs/apps/
     $ chmod +x /Volumes/munki_repo/pkgs/apps/SPSS_22.dmg
 ```
-* Create the pkginfo file SPSS_22.plist at /Volumes/munki_repo/pkgsinfo/apps/:
+* Create the pkginfo file `SPSS_22.plist` at `/path/to/munki_repo/pkgsinfo/apps/`:
 ```xml
     <?xml version="1.0" encoding="UTF-8"?>
     <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -159,7 +159,7 @@
 ```
     $ rm -rf /tmp/SPSSStatistics ~/SPSS_22.dmg
 ```
-* For completeness, to reduce the risk of attempting to install on a full disk, find out the installed_size on a Mac with SPSS installed, for entering into the plist:
+* For completeness, to reduce the risk of attempting to install on a full disk, find out the `installed_size` on a Mac with SPSS installed, for entering into the plist:
 ```
     $ cd /Applications/IBM/SPSS/Statistics/22
     $ du -k

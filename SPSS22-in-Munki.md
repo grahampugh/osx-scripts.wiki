@@ -151,6 +151,11 @@
     </plist>
 ```
 * Ideally this would have an `installer_item_hash key` for integrity. You can cheat and use an existing installation for that.
+* For completeness, to reduce the risk of attempting to install on a full disk, find out the `installed_size` on a Mac with SPSS installed, for entering into the plist:
+```
+    $ cd /Applications/IBM/SPSS/Statistics/22
+    $ du -k
+```
 * Don't forget to makecatalogs:
 ```
     $ makecatalogs
@@ -158,9 +163,4 @@
 * It should now be safe to remove the cruft you created:
 ```
     $ rm -rf /tmp/SPSSStatistics ~/SPSS_22.dmg
-```
-* For completeness, to reduce the risk of attempting to install on a full disk, find out the `installed_size` on a Mac with SPSS installed, for entering into the plist:
-```
-    $ cd /Applications/IBM/SPSS/Statistics/22
-    $ du -k
 ```

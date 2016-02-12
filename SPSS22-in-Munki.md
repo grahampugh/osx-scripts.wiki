@@ -48,9 +48,9 @@
         <key>installer_item_location</key>
         <string>apps/SPSS_22.dmg</string>
         <key>installer_item_size</key>
-        <string>703004</string>
+        <integer>703004</integer>
         <key>installed_size</key>
-        <string>842936</string>
+        <integer>842936</integer>
         <key>installer_type</key>
         <string>copy_from_dmg</string>
         <key>installs</key>
